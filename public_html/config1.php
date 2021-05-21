@@ -1,10 +1,10 @@
 <?php
 /* Database credentials. Assuming you are running MySQL
 server with default setting (user 'root' with no password) */
-define('DB_SERVER', '45.130.229.245');
-define('DB_USERNAME', 'admin_yash');
-define('DB_PASSWORD', 'Yashsaibablu@321');
-define('DB_NAME', 'admin_default');
+define('DB_SERVER', 'xx');
+define('DB_USERNAME', 'xx');
+define('DB_PASSWORD', 'xx');
+define('DB_NAME', 'xx');
  define('port',NULL);
 /* Attempt to connect to MySQL database */
 $link = new mysqli(DB_SERVER, DB_USERNAME, DB_PASSWORD, DB_NAME,port);
