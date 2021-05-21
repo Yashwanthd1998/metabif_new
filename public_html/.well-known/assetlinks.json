@@ -1,0 +1,5 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target" : { "namespace": "android_app", "package_name": "com.metabif.twa",
+                   "sha256_cert_fingerprints": ["24:FD:B8:50:F1:5B:7C:97:22:CC:76:3F:87:F1:86:F7:3B:D4:A8:44:85:7E:8E:57:DB:21:B8:47:51:1C:2D:FC"] }
+    }]

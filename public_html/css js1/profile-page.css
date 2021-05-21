@@ -1,0 +1,88 @@
+	body{ background-color:#121212;}
+	
+	.navbar-brand h4{ font-family: 'Pacifico', cursive !important; opacity:87% !important;}
+
+	*{ font-family: 'Ubuntu', sans-serif; }
+	
+	.true-color { background:color:#121212 !important;}
+	
+	.cgreen-color { background-color:#38a1f3 !important;  color:black;}
+	
+	.navbar { background-color:#121212 !important; border-bottom:0px solid #121212; z-index:99; }
+	
+	.ic-size{ font-size:25px; color:#ffffff; opacity:60%;}
+	.ic-size:hover { color:#29b6f6 ; opacity:100%; }
+	
+	h4 { color:#ffffff; opacity:87%;}
+	
+	
+	
+	.container{ margin-top:10px;  padding-bottom:10px;}
+	
+	.grid { padding-bottom:10px;  }
+	
+	.grid-item { width: 300px; margin-left:45px !important; margin-top:10px !important; border-radius:6px !important; position:relative; background:#272727; padding:6px 6px 0px 6px;}
+	
+	img , video { max-width:100%; }
+	
+	.navbar-brand h4{ letter-spacing:3px; font:Courier;}
+	
+	i { color:white; z-index:1; position:absolute; top:2%; left:85%; }
+	
+	#on{ display:none; }
+	
+	#search { background-color:#121212 !important; border:2px solid #38a1f3 !important; outline-color:#38a1f3 !important; }
+	
+	
+	.dpdown { border-top-right-radius:3.5px !important; border-bottom-right-radius:3.5px !important; }
+	
+	@media ( max-width: 990px) { 
+	.grid-item { width:46%; margin-left:10px !important;}
+
+	}
+	
+	@media only screen and (max-width: 1200px) and (min-width: 991px) {
+		.grid-item { width:30% !important; margin-left:15px !important;}
+		
+	}
+	
+	
+	.ic-size{ font-size:25px;}
+	
+	.go{ border-radius:0; border-bottom:0.5px solid black; }
+	
+	.cgreen-color {
+			padding:8px !important;
+		}
+	.ic-size {
+			font-size: 20px !important;
+		}
+	.white{
+		color:#ffffff;
+	}
+	
+	.red {
+		color:red;
+	}
+	.like { cursor:pointer;}
+	
+	@media ( max-width:480px) {
+	
+			#date {
+				float:none !important;
+			}
+		
+	}
+	
+	@media only screen and (max-width: 479px) and (min-width: 364px) {
+	
+			#date {
+				margin-left:5px;
+			}
+		
+	}
+	
+	.grid p {
+		opacity:60%;
+		
+	}
