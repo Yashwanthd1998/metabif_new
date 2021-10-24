@@ -1,3 +1,4 @@
+/*
 <html>
 <body>
 <head>
@@ -77,4 +78,4 @@ else
 echo "no";
 }
 
-?>
+?>*/
